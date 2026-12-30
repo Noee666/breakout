@@ -1,3 +1,2 @@
-pub mod object_2d;
-pub mod movement;
-mod ball;
+pub mod ball;
+pub mod paddle;
